@@ -30,6 +30,7 @@ This repo puts those columns front and center. Each row links to a hands-on guid
 | **Railway** | Trial credit, then usage-based | n/a | **Yes** — the old free tier is gone; now a limited trial | [Guide](https://toolfreebie.com/railway-heroku-alternative/) |
 | **Hugging Face Spaces** | Free tier to host AI demos/apps, incl. ZeroGPU | **Yes** — free Spaces sleep after inactivity | No | [Guide](https://toolfreebie.com/hugging-face-spaces-free-gpu/) |
 | **Koyeb** | Free tier **closed to new users** (2026) — see alternatives | n/a | **Yes** — free Starter gone; guide lists free hosts that don't sleep | [Guide](https://toolfreebie.com/koyeb-free-tier-alternatives/) |
+| **ACLClouds** | 1 Discord or Telegram bot (Node.js or Python), 315 MB RAM, 715 MB disk, no card | **No** | **Only if you forget it**: free manual renewal every 4 days, or the bot is suspended | [Provider page](https://aclclouds.com/en/bots) |
 
 > 💡 The killer combo: run **Coolify on an Oracle Always-Free ARM box** → your own push-to-deploy Heroku, $0/month, no sleep, no expiry.
 
