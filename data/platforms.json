@@ -8,7 +8,8 @@
     "paas": [
       { "platform": "Render", "free": "web services + static sites", "sleeps": true, "expires": false, "note": "web services spin down after ~15 min idle; static sites don't", "guide": "https://toolfreebie.com/render-hosting-review/" },
       { "platform": "Coolify", "free": "self-hosted open-source PaaS on your own server", "sleeps": false, "expires": false, "note": "free = you run it; pairs perfectly with Oracle Always Free", "guide": "https://toolfreebie.com/coolify-self-hosted-paas/" },
-      { "platform": "Railway", "free": "trial credit then usage-based", "sleeps": null, "expires": true, "note": "old free tier removed; now a limited trial", "guide": "https://toolfreebie.com/railway-heroku-alternative/" }
+      { "platform": "Railway", "free": "trial credit then usage-based", "sleeps": null, "expires": true, "note": "old free tier removed; now a limited trial", "guide": "https://toolfreebie.com/railway-heroku-alternative/" },
+      { "platform": "ACLClouds", "free": "1 Discord or Telegram bot (Node.js or Python), 315 MB RAM, 715 MB disk", "sleeps": false, "expires": false, "note": "free manual renewal every 4 days, or the bot is suspended until renewed", "guide": "https://aclclouds.com/en/bots" }
     ],
     "frontend_static": [
       { "platform": "Cloudflare Pages", "free": "unlimited requests & bandwidth, 500 builds/mo", "sleeps": false, "note": "most generous; build minutes are the only real cap", "guide": "https://toolfreebie.com/vercel-netlify-cloudflare/" },
